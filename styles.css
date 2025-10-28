@@ -1,0 +1,9 @@
+.group1:hover> div::after {
+border: 1px solid plum;
+background-color: yellow;
+content: "yess"
+}
+
+div[class*="group"]:hover {
+    color: blue;
+}
