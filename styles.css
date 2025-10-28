@@ -1,9 +1,29 @@
-.group1:hover> div::after {
-border: 1px solid plum;
-background-color: yellow;
-content: "yess"
+.char1, .char2, .char3, .char4 , .methods, .methods{
+    border: 1px solid black;
+    width: min(200px, 20%);
 }
+.characters {
+    display: flex;
 
-div[class*="group"]:hover {
-    color: blue;
+}
+.methods {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 200;
+}
+.methods > div {
+    border: 1px solid black;
+}
+.bar {
+    width: 80px;
+    height: 8px;
+    border: 1px solid black;
+}
+.powerBar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.power {
+    text-align: center;
 }
